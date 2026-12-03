@@ -5,6 +5,11 @@
 ### GFBS为了在《Minecraft》中 1+:1(+MORE) 还原 Roblox游戏《QS Energy Research Facility》而生！
 
 ---
+
+[GMAP-LUA 相关教程(AlpBv1042)](./docs/GMAP-LUA-AlpBv.1042.MD)
+
+---
+
 The first Alpha version of this mod is currently under development. The project will be fully open-sourced once the CCNR-QAEC server officially opens.
 
 该模组的首个 Alpha 版本目前正在开发中。待 [CCNR-QAEC(QQ群)](https://qm.qq.com/q/ct24z3u2Qw) 服务器正式开放后，本项目将全面开源。
