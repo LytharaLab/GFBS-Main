@@ -6,7 +6,7 @@
 
 ---
 
-[GMAP-LUA 相关教程(AlpBv1046)](./docs/GMAP-LUA-AlpBv.1046.MD)
+[GMAP-LUA 相关教程(AlpBv1047)](./docs/GMAP-LUA-AlpBv.1047.MD)
 
 ---
 
